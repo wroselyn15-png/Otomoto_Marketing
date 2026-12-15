@@ -1,0 +1,22 @@
+artifact_path: file:C:/Users/USER/PycharmProjects/Otomoto/mlruns/1/models/m-7660f376554648d1aec485c4001413cd/artifacts
+flavors:
+  python_function:
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.tensorflow
+    python_version: 3.14.7
+  tensorflow:
+    code: null
+    data: data
+    keras_version: 2.22.0
+    model_type: keras
+    save_format: tf
+mlflow_version: 3.18.1
+model_id: m-7660f376554648d1aec485c4001413cd
+model_size_bytes: 53505
+model_uuid: m-7660f376554648d1aec485c4001413cd
+prompts: null
+run_id: ed6e6a593cdf4fc096a9a6ca8f70841d
+utc_time_created: '2026-12-15 11:01:30.571489'
